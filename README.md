@@ -47,7 +47,6 @@ Run Main.java
 The following class diagram shows the relationships between core entities,
 services, repositories, and utility classes used in LearnTrack.
 
-```mermaid
 classDiagram
 
     class Person {
